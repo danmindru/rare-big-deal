@@ -561,6 +561,8 @@ Free & open-source.
 | 👻 | [Ghost](https://ghostformac.com/black-friday) | Your Mac will never be the same: say one sentence and Ghost takes over your Mac to do the whole task across your apps, and writes as you. It learns you from your own texts and mail. | **60% OFF** the license: **$249 → $99** once, no code needed. Plus an AI plan from $19/mo. | 2026-12-01 |
 | 🪟 | [Command Reopen](https://commandreopen.com/) | Use native Cmd+Tab to bring back minimized windows or open a new window when an app has none. | **50% OFF** Lifetime in-app purchase ($9.99 → $4.99 USD) in ten selected Mac App Store regions with [Apple offer code BF2026](https://apps.apple.com/redeem?ctx=offercodes&id=6757333924&code=BF2026). Ends November 30 at 11:59 p.m. Pacific. | 2026-11-30 |
 | 🎤 | [VoiceLeap](https://voiceleap.ai) | Mac app for near real-time voice-to-voice translation of calls, videos and shows, with live subtitles if you want them. | **25% OFF** Standard annual (~~$29~~ $21.75/year) and Standard Lifetime (~~$49~~ $36.75 once) with code **HOLIDAY_26**. 7-day free trial, no card. | 2027-01-03 |
+| 🧹 | [Atzuno Safe Data Cleaner](https://www.atzuno.com/go/gh-1128-bf-rbd/safe-data-cleaner/) | Mac cleaner that shows what is safe to delete. Every item is rated Safe, Review, Backup recommended or Protected, and nothing is deleted until you approve it. | **50% OFF** the one-time licence ($24.99 → $12.49) with code **BF50**, applied by the Buy button | 2026-12-06 |
+| 🖼️ | [Atzuno: Photo & Video Cleaner for Mac](https://www.atzuno.com/go/gh-1128-bf-rbd/mac-photo-cleaner/) | Finds duplicate photos in folders, Photos, Lightroom Classic and Capture One and deletes them safely. Clean your first 100 photos free. | **50% OFF**, pay once ($14.99 → $7.49) with code **BF50**; half price on the Mac App Store too | 2026-12-06 |
 
 
 ### Design Tools
@@ -801,6 +803,7 @@ Free & open-source.
 | 📷 | [SILVER: Black & White Camera](https://apps.apple.com/app/id6813106996) | Black-and-white film camera for iPhone and iPad with six free films and a private photo journal. No account, no ads, no subscription. | **40% OFF** SILVER Pro, one-time ~~$4.99~~ $2.99 on the App Store, no code. Local prices vary | 2026-12-01 |
 | 💬 | [VidCap: AI Captions for Videos](https://vidcap.app/promos/BLACKFRIDAY26) | Adds accurate automatic captions and subtitles to your videos in seconds, with styles made for TikTok, Reels and Shorts. iPhone, iPad and Mac. | **35% OFF** the first year of VidCap Pro yearly ($59.99 → $38.99) with code BLACKFRIDAY26. [App Store](https://apps.apple.com/app/id1620725834). | 2026-12-01 |
 | 🎬 | [Teleprompter AI](https://teleprompter.so/promos/BLACKFRIDAY26) | A teleprompter that scrolls your script while you record with the camera, follows your voice, and adds captions to the video. iPhone, iPad and Mac. | **35% OFF** the first year of yearly Pro ($59.99 → $38.99) with code BLACKFRIDAY26. [App Store](https://apps.apple.com/app/id6463623914). | 2026-12-01 |
+| 📱 | [Atzuno: Photo & Video Cleaner](https://www.atzuno.com/go/gh-1128-bf-rbd/phone/) | Frees iPhone storage safely: duplicates, blurry photos, old screenshots and big videos, with the space each clean-up frees shown first. | **50% OFF** the one-time purchase (€15.99 → €7.99), in the app, no code | 2026-12-06 |
 
 
 ### Health & Fitness
