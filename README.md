@@ -612,6 +612,7 @@ Free & open-source.
 | 🗒️ | [FiveNotes](https://www.apptorium.com/fivenotes) | Focused Mac menu bar app for exactly five quick notes, with Markdown, themes, iCloud sync and automation. | **50% OFF** one-time purchase ($7.99 → $3.99), no code needed | 2026-12-06 |
 | ✍️ | [Meboki](https://meboki.com/#pricing) | Offline grammar checker for Mac. Checks English as you type in any app with an open-weight model running on your Mac, so your text never leaves it. Underlines mistakes and fixes them in place. Open source (GPL-3.0), no account, no subscription. | **26% OFF** one-time licence ($39 → $29, 1 Mac, all future updates included), no code needed, applied at checkout | 2026-12-01 |
 | 🗒️ | [NotePorter](https://tidyware.app/noteporter/) | Lets Claude, Cursor and other MCP clients search, read and write your Apple Notes, locally on your Mac, with one-click connect. It never deletes notes. macOS 14 or later. | **30% OFF** for Black Friday, code **BF2026** applied automatically at checkout, one-time purchase, until Dec 1, 2026: ~~$15~~ **$10.50** | 2026-12-01 |
+| ☕ | [Coffee](https://coffeetext.app) | Native Markdown notes app for Mac, iPhone and iPad. Plain .md files in your own folder; sums, currencies and time zones answered beside the line; meeting notes recorded on the Mac with no bot joining the call. | **30% OFF** your first payment, no code needed, taken off at checkout: first month ~~$4~~ $2.80, first year ~~$35~~ $24.50, or two-year licence ~~$95~~ $66.50. 14-day free trial, no card | 2026-12-08 |
 
 
 ### Menu Bar & More
