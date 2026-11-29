@@ -2268,5 +2268,80 @@ module.exports = {
       logo: 'public/static/images/overrides/ai-architectures/logo.png',
       ogImage: 'public/static/images/overrides/ai-architectures/og-image.png',
     },
+    // Banner is a screenshot of the official website (og:image is an unbranded code screenshot). The logo is the official favicon.
+    'proweblook': {
+      logo: 'public/static/images/overrides/proweblook/logo.png',
+      ogImage: 'public/static/images/overrides/proweblook/og-image.png',
+    },
+    // Official og:image. The logo is the official apple-touch-icon.
+    'micronotch': {
+      logo: 'public/static/images/overrides/micronotch/logo.png',
+      ogImage: 'public/static/images/overrides/micronotch/og-image.png',
+    },
+    // Official og:image. The logo is the official app icon.
+    'uptend': {
+      logo: 'public/static/images/overrides/uptend/logo.png',
+      ogImage: 'public/static/images/overrides/uptend/og-image.png',
+    },
+    // Official og:image. The logo is the official app icon.
+    'sweepvault': {
+      logo: 'public/static/images/overrides/sweepvault/logo.png',
+      ogImage: 'public/static/images/overrides/sweepvault/og-image.png',
+    },
+    // Official og:image. The logo is the official app icon.
+    'loadtide': {
+      logo: 'public/static/images/overrides/loadtide/logo.png',
+      ogImage: 'public/static/images/overrides/loadtide/og-image.png',
+    },
+    // Banner is a screenshot of the official website (og:image is an unbranded background). The logo is the official apple-touch-icon.
+    'lumozai': {
+      logo: 'public/static/images/overrides/lumozai/logo.png',
+      ogImage: 'public/static/images/overrides/lumozai/og-image.png',
+    },
+    // Official og:image. The logo is the official apple-touch-icon.
+    'cinenotch': {
+      logo: 'public/static/images/overrides/cinenotch/logo.png',
+      ogImage: 'public/static/images/overrides/cinenotch/og-image.png',
+    },
+    // Official og:image. The logo is the official App Store icon.
+    'fardel': {
+      logo: 'public/static/images/overrides/fardel/logo.png',
+      ogImage: 'public/static/images/overrides/fardel/og-image.png',
+    },
+    // Banner is a screenshot of the official website (og:image returns 404). The logo is the official apple-touch-icon.
+    'draw3d': {
+      logo: 'public/static/images/overrides/draw3d/logo.png',
+      ogImage: 'public/static/images/overrides/draw3d/og-image.png',
+    },
+    // Official og:image. The logo is the official App Store icon.
+    'arabic-for-kids-alphabet': {
+      logo: 'public/static/images/overrides/arabic-for-kids-alphabet/logo.png',
+      ogImage: 'public/static/images/overrides/arabic-for-kids-alphabet/og-image.png',
+    },
+    // Official og:image. The logo is the official App Store icon.
+    'english-for-kids-alphabet': {
+      logo: 'public/static/images/overrides/english-for-kids-alphabet/logo.png',
+      ogImage: 'public/static/images/overrides/english-for-kids-alphabet/og-image.png',
+    },
+    // Official og:image. The logo is the official App Store icon.
+    'french-for-kids-alphabet': {
+      logo: 'public/static/images/overrides/french-for-kids-alphabet/logo.png',
+      ogImage: 'public/static/images/overrides/french-for-kids-alphabet/og-image.png',
+    },
+    // Official og:image. The logo is the official App Store icon.
+    'spanish-for-kids-alphabet': {
+      logo: 'public/static/images/overrides/spanish-for-kids-alphabet/logo.png',
+      ogImage: 'public/static/images/overrides/spanish-for-kids-alphabet/og-image.png',
+    },
+    // Official og:image. The logo is the official apple-touch-icon.
+    'off-grid-ai-pro': {
+      logo: 'public/static/images/overrides/off-grid-ai-pro/logo.png',
+      ogImage: 'public/static/images/overrides/off-grid-ai-pro/og-image.png',
+    },
+    // Official og:image. The logo is the official App Store icon.
+    'shymea-birth-chart-astrology': {
+      logo: 'public/static/images/overrides/shymea-birth-chart-astrology/logo.png',
+      ogImage: 'public/static/images/overrides/shymea-birth-chart-astrology/og-image.png',
+    },
   },
 };
