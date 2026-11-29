@@ -2343,5 +2343,10 @@ module.exports = {
       logo: 'public/static/images/overrides/shymea-birth-chart-astrology/logo.png',
       ogImage: 'public/static/images/overrides/shymea-birth-chart-astrology/og-image.png',
     },
+    // Official og:image. The logo is the official favicon.svg rendered to PNG (512x512).
+    'lucideseo': {
+      logo: 'public/static/images/overrides/lucideseo/logo.png',
+      ogImage: 'public/static/images/overrides/lucideseo/og-image.png',
+    },
   },
 };
