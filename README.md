@@ -221,6 +221,7 @@ Free & open-source.
 | ☁️ | [Beam](https://www.beam.cloud/pricing) | Serverless GPUs, sandboxes and VMs for AI apps and agents, billed by usage: GPU inference endpoints, code sandboxes for agents, task queues and VMs, deployed from Python or any container. | **2x credits**: every credit purchase is matched 1:1, up to $100 in free credits (buy $20, get $20 free). Auto-applied, no code needed, new and existing accounts | 2026-12-01 |
 | 📲 | [NumberOTP](https://www.numberotp.com/blog/cheap-otp-numbers) | Pay-per-use virtual phone numbers for receiving SMS/OTP codes when testing your own sign-up flows: REST API, SDKs (Node/TS, Python, Go, PHP), CLI and MCP server, automatic refund if no SMS arrives. | **20% OFF** every OTP number (e.g. ~~$0.34~~ **$0.27**) and **50% OFF** number rentals, applied automatically, no code needed. | 2026-12-01 |
 | 🛡️ | [AdverseMonitor](https://adversemonitor.com/black-friday) | Alerts security teams when ransomware leak sites or Telegram posts name a monitored domain. | 40–60% off the first year for new annual subscribers, applied automatically. | 2027-01-01 |
+| ⚡ | [LumozAI](https://lumozai.com/pricing) | Unified pay-as-you-go AI API, MCP server, and Web Studio for 78+ image, video, audio, vision, and language models on one balance. No subscription; credits valid for 1 year. | **Up to +40% bonus credits** on top-ups (+15% on $10+, +25% on $25+, +35% on $50+, +40% on $100+; max $100 bonus per account). Auto-applied, no code needed. | 2026-12-03 |
 
 
 ### Browser Extensions
