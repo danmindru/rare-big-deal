@@ -875,6 +875,7 @@ Free & open-source.
 | ✈️ | [Pilot – Flight Logbook](https://appsthere.com/apps/pilote) | Pilot logbook with EASA and FAA rules on the same flights. Night time is computed from the route. Works offline. | **33% OFF** Pro ($29.99 → $19.99 USD), one-time Pro in-app purchase for Mac, iPhone and iPad, applied automatically in the App Store, no code needed. | 2026-12-01 |
 | ⚓ | [SeaTally – Sea Time Logbook](https://appsthere.com/apps/seatally) | Sea time logbook for RYA Yachtmaster and USCG licences. Records passages by GPS and fills the CG-719S form. | **33% OFF** Pro ($29.99 → $19.99 USD), one-time Pro in-app purchase for Mac, iPhone and iPad, applied automatically in the App Store, no code needed. | 2026-12-01 |
 | 🔧 | [Serviced – Maintenance Log](https://appsthere.com/apps/serviced) | One offline maintenance log for home, car, boat and gear. Tasks come due by date or by hours and miles. | **33% OFF** Pro ($14.99 → $9.99 USD), one-time Pro in-app purchase for Mac, iPhone and iPad, applied automatically in the App Store, no code needed. | 2026-12-01 |
+| 🧳 | [Fardel](https://fardelapp.com/?ref=rarebigdeal) | Travel planner for iPhone: packing lists, day-by-day plans on a map, trip budgets, shared costs and offline guides for 70+ countries. Free plan, no account. | **50% OFF** Pro Lifetime ($79.99 → $39.99 US, local prices vary), one-time purchase, no code needed. Starts on 2026-11-27 | 2027-01-01 |
 
 
 ### Other
