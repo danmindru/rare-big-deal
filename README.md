@@ -101,6 +101,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🔲 | [MicroNotch](https://micronotch.app/buy) | Mac notch app with 20+ tools, including on-device dictation in 25 languages, Code mode for Codex, Claude Code, Cursor and Antigravity, clipboard history, file shelf, calendar and music. A built-in notch is optional. macOS 15 or later, Apple silicon and compatible Intel. One-off licence for two Macs. 3-day trial, no card. | **50% OFF** the one-off licence for two Macs (~~£14.99~~ **£7.50**) with code **BF50**. Enter the code at checkout until 7 December 2026 (UK time). | 2026-12-07 |
 | 📸 | [Shotomatic](https://shotomatic.com) | Automate screenshots on Mac for tutorials, QA evidence, website capture, and timelapses. | **40% OFF** Lifetime licenses (1 or 3 seats) with code **BF2026** | 2026-12-31 |
 | 🗄️ | [DynoTable](https://dynotable.com) | DynamoDB GUI for Apple Silicon Macs, Windows and Linux. Its SQL Workbench runs JOIN, GROUP BY and aggregates that PartiQL can't, and the AI agent runs on your own AWS Bedrock keys. | **50% OFF** Individual for 12 months: $54 instead of $108 for the first year, or $6/mo instead of $12, with code **BF50** | 2026-12-03 |
 | 🗄️ | [1bench](https://1bench.dev/black-friday) | Desktop GUI for 25+ databases: PostgreSQL, MySQL, Redis, ClickHouse, MongoDB, Qdrant and more. Works on Mac, Windows and Linux. | **50% OFF** the Solo lifetime licence ($199 → $99) with code **FCBF26**. Starts on 2026-11-20 | 2026-12-01 |
