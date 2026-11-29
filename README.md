@@ -677,6 +677,7 @@ Free & open-source.
 | 🎚️ | [Switchy](https://getswitchy.app/black-friday) | Menu bar utility with 31 one-click Mac switches (Dark Mode, Keep Awake, hide desktop icons and more), plus deploy status, 2FA codes and Claude/Codex usage limits. macOS 14 or later. One-time purchase for up to 3 Macs, free 7-day trial. | **50% OFF** one-time purchase (~~$4.99~~ **$2.49**) with code **BLACKFRIDAY50**, pre-filled by the Buy button. | 2026-12-01 |
 | ☕ | [Awakelet](https://tidyware.app/awakelet/) | Menu bar app that keeps your Mac awake for a set time, until an app quits or until downloads finish. macOS 14 or later. | **30% OFF** for Black Friday, code **BF2026** applied automatically at checkout, one-time purchase, until Dec 1, 2026: ~~$9~~ **$6.30** | 2026-12-01 |
 | 📱 | [Yado](https://yado.house/) | Native Mac app that cleans up and manages an iPhone from the Mac: finds duplicate photos, large videos and unused apps, exports photos, moves files and keeps backups on your own Mac. macOS 14+. | **20% OFF** one-time license, ~~$19~~ $15.20, applied automatically at checkout, no code. Pay once, free updates, one license for two Macs. Nov 25 - Dec 30, 2026 | 2026-12-30 |
+| 🎬 | [CineNotch](https://cinenotch.cam/?ref=rare-big-deal) | Docks Picture in Picture into your MacBook’s notch so the video isn’t over your work. Native macOS app, 72-hour free trial, then $14.99 once. | **30% OFF** the one-time license ($14.99 → $10.49) with code **BLACKFRIDAY30**. Nov 29 – Nov 30, 2026. Submitted by the maker. | 2026-11-30 |
 
 
 [⬆️ All categories](#table-of-contents)
