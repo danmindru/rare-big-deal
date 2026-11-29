@@ -2233,5 +2233,40 @@ module.exports = {
       logo: 'public/static/images/overrides/sound-contour/logo.png',
       ogImage: 'public/static/images/overrides/sound-contour/og-image.png',
     },
+    // Official og:image. The logo is the official 512px web app icon.
+    'openllm': {
+      logo: 'public/static/images/overrides/openllm/logo.png',
+      ogImage: 'public/static/images/overrides/openllm/og-image.png',
+    },
+    // Official og:image. The logo is the official 1024px app icon.
+    'heretic-lazy-shot': {
+      logo: 'public/static/images/overrides/heretic-lazy-shot/logo.png',
+      ogImage: 'public/static/images/overrides/heretic-lazy-shot/og-image.png',
+    },
+    // Official og:image. The logo is the official Mac App Store icon.
+    'atzuno-safe-data-cleaner': {
+      logo: 'public/static/images/overrides/atzuno-safe-data-cleaner/logo.png',
+      ogImage: 'public/static/images/overrides/atzuno-safe-data-cleaner/og-image.png',
+    },
+    // Official og:image (share card). The logo is the official Mac App Store icon.
+    'atzuno-photo-video-cleaner-for-mac': {
+      logo: 'public/static/images/overrides/atzuno-photo-video-cleaner-for-mac/logo.png',
+      ogImage: 'public/static/images/overrides/atzuno-photo-video-cleaner-for-mac/og-image.png',
+    },
+    // Official og:image (share card). The logo is the official App Store icon.
+    'atzuno-photo-video-cleaner': {
+      logo: 'public/static/images/overrides/atzuno-photo-video-cleaner/logo.png',
+      ogImage: 'public/static/images/overrides/atzuno-photo-video-cleaner/og-image.png',
+    },
+    // Official og:image. The logo is the official App Store icon.
+    'coffee': {
+      logo: 'public/static/images/overrides/coffee/logo.png',
+      ogImage: 'public/static/images/overrides/coffee/og-image.png',
+    },
+    // Banner is a screenshot of the official website (og:image is a square example render). The logo is the official apple-touch-icon.
+    'ai-architectures': {
+      logo: 'public/static/images/overrides/ai-architectures/logo.png',
+      ogImage: 'public/static/images/overrides/ai-architectures/og-image.png',
+    },
   },
 };
