@@ -1,1 +1,1 @@
-module.exports = { stars: 447, forks: 933, contributors: 471 };
+module.exports = { stars: 447, forks: 940, contributors: 471 };
