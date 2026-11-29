@@ -954,6 +954,7 @@ Free & open-source.
 | 🖌️ | [1DesignTool](https://1designtool.com/#pricing) | Local design studio your coding agents drive to make slides, app screens and brand kits as real files, with a live preview. macOS and Windows. | **50% OFF** the one-time Pro licence ($29 → $14.50) with code **BFDEALS50** | 2026-11-29 |
 | ✨ | [holoform](https://holoform.cc/pricing?promo=BLACKFRIDAY) | Browser studio for layered trading cards and photocards with 3D holographic/foil previews, 300 DPI layout exports, and AI line art. | **20% OFF** all one-time AI credit packs + **10% extra bonus credits** automatically with code **BLACKFRIDAY** (Nov 26 - Dec 1, 2026) | 2026-12-01 |
 | 🏠 | [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser. | **35% OFF** Starter yearly ($228 → $149 a year), no code needed (Nov 24 - Dec 1, 2026) | 2026-12-01 |
+| 🎨 | [Draw3D](https://draw3d.online/pricing) | Web-based AI 2D & 3D studio: place labeled spatial region boxes on a blank canvas, upload a rough sketch, or import a 3D blockout to render photorealistic visuals and cinematic video with exact placement. | **30% OFF** all plans (Starter ~~$9~~ **$6.30/mo**, Basic ~~$15~~ **$10.50/mo**, Pro ~~$39~~ **$27.30/mo**; also applies to yearly plans) with code **CYBER30** (auto-applied at checkout). | 2026-12-01 |
 
 
 ### Video Tools
