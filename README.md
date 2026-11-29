@@ -572,6 +572,7 @@ Free & open-source.
 | 🔄 | [Uptend](https://macappkit.com/uptend/) | Finds and installs updates for every Mac app, from direct downloads, Homebrew and the App Store, and checks which apps are ready for macOS 28. A replacement for MacUpdater, which stops working on December 31. Free to scan. | **40% OFF** Uptend Pro, first year $5.99 (usually $9.99/year) with code **BF2026**, applied by the Buy button | 2026-12-03 |
 | 🧹 | [Sweepvault](https://macappkit.com/sweepvault/) | Mac cleaner that removes only what is certainly safe, shows everything first, and keeps personal files in a 30-day undo vault. Pro adds file recovery and Time Machine search. | **40% OFF** Sweepvault Pro: lifetime $17.99 (usually $29.99) or first year $7.79 (usually $12.99) with code **BF2026** | 2026-12-03 |
 | 🌊 | [Loadtide](https://macappkit.com/loadtide/) | Download manager for Mac with up to 32 connections per file, resume after sleep or Wi-Fi loss, and extensions for Safari, Chrome, Edge, Brave and Arc. | **40% OFF** Loadtide Pro: lifetime $8.99 (usually $14.99) or first year $4.19 (usually $6.99) with code **BF2026** | 2026-12-03 |
+| 🌿 | [Copyfern](https://copyfern.com) | Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection. macOS 14+. One-time licence. | **35% OFF** the lifetime licence ($19.99 → $12.99) with code **CPFBF2026** | 2026-12-04 |
 
 
 ### Design Tools
