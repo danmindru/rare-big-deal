@@ -281,6 +281,7 @@ Free & open-source.
 | 🌱 | [Spring Prompt](https://springprompt.com/plans) | Tests every LLM prompt in your app on other models and wordings, and shows when a cheaper model or a prompt fix would do. | **40% OFF** the first 3 months of either monthly plan with code **BF2026**: Basic $49 → $29.40/mo, Pro $200 → $120/mo. New subscriptions; USD, excluding tax. | 2026-12-01 |
 | 🤖 | [AGNT](https://agnt.gg/pricing) | Desktop AI agent platform: build agents and workflows that run on your own computer or a dedicated cloud instance. Free app for Windows, macOS and Linux. | **40% OFF** the first year of yearly plans with code **BLACKFRIDAY** (applied at checkout): Pro $290 → $174, Team $990 → $594 | 2026-11-30 |
 | 🖥️ | [OpenComputer](https://opencomputer.dev/blog/black-friday-2026/) | Open-source cloud coding agent: mention @Computer in Slack with a task and it works in its own cloud computer, then opens a PR. Self-host free or use the hosted plans. | **50% OFF** Pro and Max with double the work minutes, applied at checkout (no code): Pro $20 → $10/mo (4,000 min, normally 2,000); Max $200 → $100/mo (50,000 min, normally 25,000). First 50 workspaces keep it 12 months, later ones 3 months. New subscriptions. | 2026-11-30 |
+| 🔌 | [OpenLLM](https://openllm.sh/pricing) | Connect your AI subscriptions, local models and API keys once and use them in any app on any machine. macOS, Linux and web. | **50% OFF** OpenLLM Pro for the first 2 months ($30 → $15/mo), no code needed. New and free accounts. | 2026-12-04 |
 
 
 ### Productivity
@@ -561,6 +562,9 @@ Free & open-source.
 | 👻 | [Ghost](https://ghostformac.com/black-friday) | Your Mac will never be the same: say one sentence and Ghost takes over your Mac to do the whole task across your apps, and writes as you. It learns you from your own texts and mail. | **60% OFF** the license: **$249 → $99** once, no code needed. Plus an AI plan from $19/mo. | 2026-12-01 |
 | 🪟 | [Command Reopen](https://commandreopen.com/) | Use native Cmd+Tab to bring back minimized windows or open a new window when an app has none. | **50% OFF** Lifetime in-app purchase ($9.99 → $4.99 USD) in ten selected Mac App Store regions with [Apple offer code BF2026](https://apps.apple.com/redeem?ctx=offercodes&id=6757333924&code=BF2026). Ends November 30 at 11:59 p.m. Pacific. | 2026-11-30 |
 | 🎤 | [VoiceLeap](https://voiceleap.ai) | Mac app for near real-time voice-to-voice translation of calls, videos and shows, with live subtitles if you want them. | **25% OFF** Standard annual (~~$29~~ $21.75/year) and Standard Lifetime (~~$49~~ $36.75 once) with code **HOLIDAY_26**. 7-day free trial, no card. | 2027-01-03 |
+| 📸 | [Heretic Lazy Shot](https://giglabo.com/heretic/applications/heretic-lazy-shot#pricing) | Screenshot tool for macOS and Windows: capture a region, window or display, annotate with one-keystroke tools, beautify in a GPU compositor, and let AI agents drive it through a built-in MCP server. Everything stays on your machine. Lifetime license, free trial. | **30% OFF** every lifetime license with code **BF2026**, applied at checkout (1 device €14.99 → €10.49, 3 devices €29.99 → €20.99, excl. VAT). | 2026-12-31 |
+| 🧹 | [Atzuno Safe Data Cleaner](https://www.atzuno.com/safe-data-cleaner/) | Mac cleaner that shows what is safe to delete. Every item is rated Safe, Review, Backup recommended or Protected, and nothing is deleted until you approve it. | **50% OFF** the one-time licence ($24.99 → $12.49) with code **BF50**, applied by the Buy button | 2026-12-06 |
+| 🖼️ | [Atzuno: Photo & Video Cleaner for Mac](https://www.atzuno.com/mac-photo-cleaner/) | Finds duplicate photos in folders, Photos, Lightroom Classic and Capture One and deletes them safely. Clean your first 100 photos free. | **50% OFF**, pay once ($14.99 → $7.49) with code **BF50**; half price on the Mac App Store too | 2026-12-06 |
 
 
 ### Design Tools
@@ -612,6 +616,7 @@ Free & open-source.
 | 🗒️ | [FiveNotes](https://www.apptorium.com/fivenotes) | Focused Mac menu bar app for exactly five quick notes, with Markdown, themes, iCloud sync and automation. | **50% OFF** one-time purchase ($7.99 → $3.99), no code needed | 2026-12-06 |
 | ✍️ | [Meboki](https://meboki.com/#pricing) | Offline grammar checker for Mac. Checks English as you type in any app with an open-weight model running on your Mac, so your text never leaves it. Underlines mistakes and fixes them in place. Open source (GPL-3.0), no account, no subscription. | **26% OFF** one-time licence ($39 → $29, 1 Mac, all future updates included), no code needed, applied at checkout | 2026-12-01 |
 | 🗒️ | [NotePorter](https://tidyware.app/noteporter/) | Lets Claude, Cursor and other MCP clients search, read and write your Apple Notes, locally on your Mac, with one-click connect. It never deletes notes. macOS 14 or later. | **30% OFF** for Black Friday, code **BF2026** applied automatically at checkout, one-time purchase, until Dec 1, 2026: ~~$15~~ **$10.50** | 2026-12-01 |
+| ☕ | [Coffee](https://coffeetext.app) | Native Markdown notes app for Mac, iPhone and iPad. Plain .md files in your own folder; sums, currencies and time zones answered beside the line; meeting notes recorded on the Mac with no bot joining the call. | **30% OFF** your first payment, no code needed, taken off at checkout: first month ~~$4~~ $2.80, first year ~~$35~~ $24.50, or buy once with two years of updates ~~$95~~ $66.50. 14-day free trial, no card | 2026-12-08 |
 
 
 ### Menu Bar & More
@@ -801,6 +806,7 @@ Free & open-source.
 | 📷 | [SILVER: Black & White Camera](https://apps.apple.com/app/id6813106996) | Black-and-white film camera for iPhone and iPad with six free films and a private photo journal. No account, no ads, no subscription. | **40% OFF** SILVER Pro, one-time ~~$4.99~~ $2.99 on the App Store, no code. Local prices vary | 2026-12-01 |
 | 💬 | [VidCap: AI Captions for Videos](https://vidcap.app/promos/BLACKFRIDAY26) | Adds accurate automatic captions and subtitles to your videos in seconds, with styles made for TikTok, Reels and Shorts. iPhone, iPad and Mac. | **35% OFF** the first year of VidCap Pro yearly ($59.99 → $38.99) with code BLACKFRIDAY26. [App Store](https://apps.apple.com/app/id1620725834). | 2026-12-01 |
 | 🎬 | [Teleprompter AI](https://teleprompter.so/promos/BLACKFRIDAY26) | A teleprompter that scrolls your script while you record with the camera, follows your voice, and adds captions to the video. iPhone, iPad and Mac. | **35% OFF** the first year of yearly Pro ($59.99 → $38.99) with code BLACKFRIDAY26. [App Store](https://apps.apple.com/app/id6463623914). | 2026-12-01 |
+| 📱 | [Atzuno: Photo & Video Cleaner](https://www.atzuno.com/phone/) | Frees iPhone storage safely: duplicates, blurry photos, old screenshots and big videos, with the space each clean-up frees shown first. | **50% OFF** the one-time purchase (€15.99 → €7.99), in the app, no code | 2026-12-06 |
 
 
 ### Health & Fitness
@@ -947,6 +953,7 @@ Free & open-source.
 | 🎮 | [SpriteCanvas](https://spritecanvas.com/pricing/) | Web app that turns a text prompt or a character image into animated 2D sprite sheets with JSON atlases for Godot, Phaser, PixiJS and Unity. | **30% OFF** the first month of Starter or Pro, billed monthly: Starter $12 → $8.40, Pro $29 → $20.30. First subscription only, then regular price. No code needed. | 2026-12-01 |
 | 🖌️ | [1DesignTool](https://1designtool.com/#pricing) | Local design studio your coding agents drive to make slides, app screens and brand kits as real files, with a live preview. macOS and Windows. | **50% OFF** the one-time Pro licence ($29 → $14.50) with code **BFDEALS50** | 2026-11-29 |
 | ✨ | [holoform](https://holoform.cc/pricing?promo=BLACKFRIDAY) | Browser studio for layered trading cards and photocards with 3D holographic/foil previews, 300 DPI layout exports, and AI line art. | **20% OFF** all one-time AI credit packs + **10% extra bonus credits** automatically with code **BLACKFRIDAY** (Nov 26 - Dec 1, 2026) | 2026-12-01 |
+| 🏠 | [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser. | **35% OFF** Starter yearly ($228 → $149 a year), no code needed (Nov 24 - Dec 1, 2026) | 2026-12-01 |
 
 
 ### Video Tools
