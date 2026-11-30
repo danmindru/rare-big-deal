@@ -263,6 +263,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🧊 | [Image3D](https://image3d.io/christmas-deal/) | Single-image and text to watertight 3D mesh (Z-up flat-base STL, 3MF, GLB, OBJ) for 3D printing & game assets. | **60% OFF** — $79 one-time (reg. $199) for 8,000 permanent non-expiring credits + Ultra unlocked | 2026-12-27 |
 | 📃 | [Page AI](https://pageai.pro) | The website generator that designs and writes clean code. | **37% OFF** with code **BF26** | 2027-01-01 |
 | 🛠️ | [Layerwise](https://layerwise.app/pricing) | Build and ship full-stack apps with database, login, email and cloud storage built in. Use your existing ChatGPT or Claude subscription for AI coding. | **20% OFF for 12 months** on all plans, monthly or annual, with code **BLACKFRIDAY2026** | 2026-12-02 |
 | 🤖 | [Aymo AI](https://aymo.ai) | All-in-one multi-AI chat platform designed for developers and teams to collaborate, create, and connect faster. | **30% OFF** paid plans, recurring (kept on every renewal), with code **BLFCM2026**. Sale runs 16 Nov–1 Dec 2026. | 2026-12-01 |
