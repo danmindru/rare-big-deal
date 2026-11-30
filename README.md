@@ -377,6 +377,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🚗 | [car customizer](https://car-customizer.online/) | Car Customizer previews paint, wheels and wraps on a vehicle photo. Project-associated resource; concepts do not verify mechanical fitment. | Standard one-time welcome grant: 9 credits (three 1K previews); later usage is credit-based. No special discount or coupon claimed. | No promotional expiry claimed |
 | ✈️ | [Let's Trip](https://letstrip.ai/pricing) | AI travel planner with personalized itineraries, hotel and flight price tracking, and price-drop alerts. | **50% OFF** Premium: $5/month (was $10) or $50/year (was $100). | 2026-12-01 |
 | 🎤 | [RapStar Studio](https://rapstarstudio.com/pricing) | Custom AI rap songs from names and facts: two song versions plus two 720p lyric videos with your photo. No account needed. | **30% OFF** one-time custom rap song ($9.90 → $6.93) with code **BF2026** | 2026-12-01 |
 | 📓 | [Dayora](https://www.dayora.ai/black-friday) | AI journal that reflects on every entry, with mood tracking and voice journaling. | **40% OFF** Plus yearly for your first year ($72 → $43.20), no code needed | 2026-12-01 |
