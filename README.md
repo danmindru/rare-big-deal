@@ -285,6 +285,7 @@ Free & open-source.
 | 🤖 | [AGNT](https://agnt.gg/pricing) | Desktop AI agent platform: build agents and workflows that run on your own computer or a dedicated cloud instance. Free app for Windows, macOS and Linux. | **40% OFF** the first year of yearly plans with code **BLACKFRIDAY** (applied at checkout): Pro $290 → $174, Team $990 → $594 | 2026-11-30 |
 | 🖥️ | [OpenComputer](https://opencomputer.dev/blog/black-friday-2026/) | Open-source cloud coding agent: mention @Computer in Slack with a task and it works in its own cloud computer, then opens a PR. Self-host free or use the hosted plans. | **50% OFF** Pro and Max with double the work minutes, applied at checkout (no code): Pro $20 → $10/mo (4,000 min, normally 2,000); Max $200 → $100/mo (50,000 min, normally 25,000). First 50 workspaces keep it 12 months, later ones 3 months. New subscriptions. | 2026-11-30 |
 | 🔌 | [OpenLLM](https://openllm.sh/pricing) | Connect your AI subscriptions, local models and API keys once and use them in any app on any machine. macOS, Linux and web. | **50% OFF** OpenLLM Pro for the first 2 months ($30 → $15/mo), no code needed. New and free accounts. | 2026-12-04 |
+| 🧊 | [Image3D](https://image3d.io/christmas-deal/) | Single-image and text to watertight 3D mesh (Z-up flat-base STL, 3MF, GLB, OBJ) for 3D printing & game assets. | **60% OFF** — $79 one-time (reg. $199) for 8,000 permanent non-expiring credits + Ultra unlocked | 2026-12-27 |
 
 
 ### Productivity
@@ -572,6 +573,7 @@ Free & open-source.
 | 🔄 | [Uptend](https://macappkit.com/uptend/) | Finds and installs updates for every Mac app, from direct downloads, Homebrew and the App Store, and checks which apps are ready for macOS 28. A replacement for MacUpdater, which stops working on December 31. Free to scan. | **40% OFF** Uptend Pro, first year $5.99 (usually $9.99/year) with code **BF2026**, applied by the Buy button | 2026-12-03 |
 | 🧹 | [Sweepvault](https://macappkit.com/sweepvault/) | Mac cleaner that removes only what is certainly safe, shows everything first, and keeps personal files in a 30-day undo vault. Pro adds file recovery and Time Machine search. | **40% OFF** Sweepvault Pro: lifetime $17.99 (usually $29.99) or first year $7.79 (usually $12.99) with code **BF2026** | 2026-12-03 |
 | 🌊 | [Loadtide](https://macappkit.com/loadtide/) | Download manager for Mac with up to 32 connections per file, resume after sleep or Wi-Fi loss, and extensions for Safari, Chrome, Edge, Brave and Arc. | **40% OFF** Loadtide Pro: lifetime $8.99 (usually $14.99) or first year $4.19 (usually $6.99) with code **BF2026** | 2026-12-03 |
+| 🌿 | [Copyfern](https://copyfern.com) | Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection. macOS 14+. One-time licence. | **35% OFF** the lifetime licence ($19.99 → $12.99) with code **CPFBF2026** | 2026-12-04 |
 
 
 ### Design Tools
@@ -1066,6 +1068,7 @@ Free & open-source.
 | 🎥 | [QuickSnip](https://quicksnip.com/pricing) | Screen recorder with instant share links for Mac and Windows: record your screen and send a link the moment you stop. Free plan available. | **50% OFF** the first year of Pro or Team with code **BLACKFRIDAY**, on monthly or yearly billing (Pro is $6/mo or $60/yr, so $3/mo or $30 for the first year). | 2026-11-30 |
 | 🎬 | [Screen Studio](https://screen.studio/) | Professional screen recorder for Mac that adds automatic zooms, smooth cursor motion, captions and camera layouts to demos and tutorials. | **40% OFF** the first year with code **BLACKFRIDAY26** | 2026-11-28 |
 | 🎚️ | [Sound Contour](https://novafieldstudio.com/soundcontour/) | System-wide equalizer for Mac with no audio driver to install: bass and treble, 10-band graphic and parametric EQ, 42 presets, and a preset for each pair of headphones and each app. iPhone and iPad remote included. | **20% OFF** the one-time Pro unlock on the Mac App Store: ~~$9.99~~ **$7.99**, no code needed. 7-day free trial, no credit card. | 2026-11-30 |
+| 🎛️ | [Align](https://alignbynetlco.com/) | Measure and tune any sound system with a mic and a laptop: RTA, SPL meter, delay finder, crossover and EQ with a reason for every filter. Opens in Chrome or Edge. RTA and SPL meter free, no account. | **10% OFF** Align Pro, one payment, no subscription: ~~US$199~~ **US$179**, no code needed. Cyber Week. | 2026-12-06 |
 
 
 ### Marketing
