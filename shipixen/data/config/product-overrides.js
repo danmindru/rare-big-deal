@@ -2348,5 +2348,20 @@ module.exports = {
       logo: 'public/static/images/overrides/lucideseo/logo.png',
       ogImage: 'public/static/images/overrides/lucideseo/og-image.png',
     },
+    // Official og:image. The logo is the official site icon (192x192).
+    'align': {
+      logo: 'public/static/images/overrides/align/logo.png',
+      ogImage: 'public/static/images/overrides/align/og-image.png',
+    },
+    // Official og:image. The logo is the official favicon.svg rendered to PNG (512x512).
+    'copyfern': {
+      logo: 'public/static/images/overrides/copyfern/logo.png',
+      ogImage: 'public/static/images/overrides/copyfern/og-image.png',
+    },
+    // Banner is a screenshot of the official Christmas deal page (the site og:image is a square showcase image). The logo is the official favicon.svg rendered to PNG (512x512).
+    'image3d': {
+      logo: 'public/static/images/overrides/image3d/logo.png',
+      ogImage: 'public/static/images/overrides/image3d/og-image.png',
+    },
   },
 };
