@@ -1007,6 +1007,7 @@ Free & open-source.
 | 📺 | [Channel Surfer](https://channelsurfer.tv/upgrade/?code=BLACKFRIDAY50) | Turn YouTube channels and playlists into a TV guide you can flip through in your browser. | **50% off Supporter Monthly** with code **BLACKFRIDAY50** (US$4.50/month for six months, then US$9/month). For accounts without an active paid subscription. | 2026-11-30 |
 | 🎬 | [Clipwing](https://clipwing.pro/pricing) | Turns your blog posts, tweets and text into short videos, and long videos into ready vertical clips. First video free. | **50% OFF** the first month of Content factory ($99.99 → $49.99) with code **BLACKCLIPS**, valid until Dec 1 | 2026-12-01 |
 | 🍿 | [ClipCreator.ai](https://clipcreator.ai/) | Create stunning faceless videos in minutes, not days! Grow your TikTok, YouTube, or Instagram faster with stunning AI-powered video creation. No skills needed - set and forget! We handle the rest. | 40% OFF first month with code **BF2026** | 2026-12-02 |
+| 🎞️ | [ABContents](https://abcontents.com/?utm_source=rarebigdeal) | Turn a PDF, slide deck or website into a narrated video with AI voice, word-by-word captions and music, in more than 500 motion-graphics styles. Pay per video, with a REST API and MCP server for AI agents. | **30% OFF** every video and API pack with code **BLACKFRIDAY**: a 30-second video costs $2.10 (was $3). Starts on 2026-11-27 | 2026-12-01 |
 
 
 ### Social
