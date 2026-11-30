@@ -687,6 +687,7 @@ Free & open-source.
 | ☕ | [Awakelet](https://tidyware.app/awakelet/) | Menu bar app that keeps your Mac awake for a set time, until an app quits or until downloads finish. macOS 14 or later. | **30% OFF** for Black Friday, code **BF2026** applied automatically at checkout, one-time purchase, until Dec 1, 2026: ~~$9~~ **$6.30** | 2026-12-01 |
 | 📱 | [Yado](https://yado.house/) | Native Mac app that cleans up and manages an iPhone from the Mac: finds duplicate photos, large videos and unused apps, exports photos, moves files and keeps backups on your own Mac. macOS 14+. | **20% OFF** one-time license, ~~$19~~ $15.20, applied automatically at checkout, no code. Pay once, free updates, one license for two Macs. Nov 25 - Dec 30, 2026 | 2026-12-30 |
 | 🎬 | [CineNotch](https://cinenotch.cam/) | Docks Picture in Picture into your MacBook’s notch so the video isn’t over your work. Native macOS app, 72-hour free trial, then $14.99 once. | **30% OFF** the one-time license ($14.99 → $10.49) with code **BLACKFRIDAY30**. Nov 29 – Nov 30, 2026. | 2026-11-30 |
+| 🔒 | [Lockabulary](https://apps.apple.com/app/id6827322789) | Menu bar app that blurs your Mac's screen every so often until you answer a few words in European Portuguese, Spanish or French. The iPhone app locks the apps you pick the same way. Spaced repetition (FSRS), no account, no ads. | **35% OFF** Lifetime unlock, one-time ($19.99 → $12.99 USD), covers Mac and iPhone, applied automatically in the App Store, no code needed. Local prices vary. | 2026-12-01 |
 
 
 [⬆️ All categories](#table-of-contents)
@@ -920,6 +921,8 @@ Free & open-source.
 | 📡 | [Skywall](https://getskywall.app/black-friday/) | Live TV wall for iPhone, iPad and Mac: up to ten live news channels on one screen, with sound from the one you tap. | **33% OFF** Skywall Full (one-time in-app purchase) ~~$5.99~~ $3.99 USD, no code needed. Nov 27 - Nov 30, 2026 | 2026-11-30 |
 | 🎟️ | [Pass Maker - Wallet Pass](https://apps.apple.com/us/app/pass-maker-wallet-pass/id6469374653) | Create Apple Wallet passes on iPhone and iPad: event tickets, loyalty cards, coupons and boarding passes from a photo, a prompt, a template or a CSV guest list. | **50% OFF** Lifetime Pro ($39.99 → $19.99 USD), no code needed. One-time purchase; local prices vary. Starts on 2026-11-28 | 2026-12-06 |
 | 📖 | [Simply Fluent](https://www.simplyfluent.com/offer/BLACKFRIDAY30/) | Reading app for language learners on iOS and Android. Tap a word for a translation on the page, and saved words stay with you in later books. | **30% OFF** the first year of Premium (€59.99 → €41.99), then €59.99/year, with code **BLACKFRIDAY30** | 2026-11-30 |
+| 🔒 | [Lockabulary](https://apps.apple.com/app/id6827322789) | Learn European Portuguese, Spanish or French vocabulary: the iPhone apps you pick stay locked until you answer a few words, and your Mac blurs the screen now and then for the same short quiz. Spaced repetition (FSRS), no account, no ads. | **35% OFF** Lifetime unlock, one-time ($19.99 → $12.99 USD), applied automatically in the App Store, no code needed. Local prices vary. | 2026-12-01 |
+| 🗡️ | [A Hallow Harvest](https://apps.apple.com/app/a-hallow-harvest/id6829938266) | Dark pixel-art metroidvania for iPhone: 7 regions, 17 bosses each built around one mechanic, two endings and New Game+. No ads, no subscription. | **40% OFF** Full Game one-time in-app purchase ($4.99 → $2.99 USD), first region free, no code needed. Starts on 2026-12-02 | 2026-12-08 |
 
 
 [⬆️ All categories](#table-of-contents)
@@ -1007,6 +1010,7 @@ Free & open-source.
 | 📺 | [Channel Surfer](https://channelsurfer.tv/upgrade/?code=BLACKFRIDAY50) | Turn YouTube channels and playlists into a TV guide you can flip through in your browser. | **50% off Supporter Monthly** with code **BLACKFRIDAY50** (US$4.50/month for six months, then US$9/month). For accounts without an active paid subscription. | 2026-11-30 |
 | 🎬 | [Clipwing](https://clipwing.pro/pricing) | Turns your blog posts, tweets and text into short videos, and long videos into ready vertical clips. First video free. | **50% OFF** the first month of Content factory ($99.99 → $49.99) with code **BLACKCLIPS**, valid until Dec 1 | 2026-12-01 |
 | 🍿 | [ClipCreator.ai](https://clipcreator.ai/) | Create stunning faceless videos in minutes, not days! Grow your TikTok, YouTube, or Instagram faster with stunning AI-powered video creation. No skills needed - set and forget! We handle the rest. | 40% OFF first month with code **BF2026** | 2026-12-02 |
+| 🎞️ | [ABContents](https://abcontents.com/) | Turn a PDF, slide deck or website into a narrated video with AI voice, word-by-word captions and music, in more than 500 motion-graphics styles. Pay per video, with a REST API and MCP server for AI agents. | **30% OFF** every video and API pack with code **BLACKFRIDAY**: a 30-second video costs $2.10 (was $3). | 2026-12-01 |
 
 
 ### Social
