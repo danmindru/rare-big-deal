@@ -2363,5 +2363,20 @@ module.exports = {
       logo: 'public/static/images/overrides/image3d/logo.png',
       ogImage: 'public/static/images/overrides/image3d/og-image.png',
     },
+    // Official og:image (1200x750). The logo is the official site icon (256x256).
+    'lockabulary': {
+      logo: 'public/static/images/overrides/lockabulary/logo.png',
+      ogImage: 'public/static/images/overrides/lockabulary/og-image.png',
+    },
+    // Official og:image. The logo is the official site icon (512x512).
+    'abcontents': {
+      logo: 'public/static/images/overrides/abcontents/logo.png',
+      ogImage: 'public/static/images/overrides/abcontents/og-image.png',
+    },
+    // Banner is the official App Store og:image (the developer has no site). The logo is the official App Store icon (512x512).
+    'a-hallow-harvest': {
+      logo: 'public/static/images/overrides/a-hallow-harvest/logo.png',
+      ogImage: 'public/static/images/overrides/a-hallow-harvest/og-image.png',
+    },
   },
 };
