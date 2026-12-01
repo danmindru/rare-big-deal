@@ -98,7 +98,7 @@ function checkArchiveMedia(root) {
   const publicRoot = path.join(root, 'shipixen', 'public');
   const canonical2025 = path.join(archiveRoot, '2025', 'images');
   if (!fs.existsSync(archiveRoot)) {
-    return ['archive directory is missing'];
+    return { errors: [`archive directory is missing at ${archiveRoot}`], publicRefs: 0, relativeRefs: 0 };
   }
 
   const publicRefs = new Map();
