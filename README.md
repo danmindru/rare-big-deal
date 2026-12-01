@@ -895,7 +895,6 @@ Free & open-source.
 | 🧳 | [CobbleSteps](https://cobblesteps.app) | Travel journal for iPhone and iPad that finds your past trips in your photo library and keeps the journal in private iCloud. | Lifetime **$39.99** (was $79.99), one-time purchase, no code needed. Dec 1–5, 2026 ([App Store](https://apps.apple.com/app/apple-store/id6797855237?pt=128429219&ct=dealslist&mt=8)) | 2026-12-05 |
 
 
-
 ### Other
 
 | | Name | Description | Deal | Expires on date |
