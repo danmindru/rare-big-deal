@@ -974,6 +974,7 @@ Free & open-source.
 | ✨ | [holoform](https://holoform.cc/pricing?promo=BLACKFRIDAY) | Browser studio for layered trading cards and photocards with 3D holographic/foil previews, 300 DPI layout exports, and AI line art. | **20% OFF** all one-time AI credit packs + **10% extra bonus credits** automatically with code **BLACKFRIDAY** (Nov 26 - Dec 1, 2026) | 2026-12-01 |
 | 🏠 | [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser. | **35% OFF** Starter yearly ($228 → $149 a year), no code needed (Nov 24 - Dec 1, 2026) | 2026-12-01 |
 | 🎨 | [Draw3D](https://draw3d.online/pricing) | Web-based AI 2D & 3D studio: place labeled spatial region boxes on a blank canvas, upload a rough sketch, or import a 3D blockout to render photorealistic visuals and cinematic video with exact placement. | **30% OFF** all plans (Starter ~~$9~~ **$6.30/mo**, Basic ~~$15~~ **$10.50/mo**, Pro ~~$39~~ **$27.30/mo**; also applies to yearly plans) with code **CYBER30** (auto-applied at checkout). | 2026-12-01 |
+| 🎟️ | [BriefPic](https://briefpic.app/en/trial?utm_source=rare-big-deal&utm_medium=directory&utm_campaign=holiday2026) | Make printable menus and gift certificates for a local shop or event. | **50% OFF** the one-time Starter Pack, $3.99 → $1.99 with **XMAS50**. 450 non-expiring HD credits. Starts on 2026-12-01 | 2026-12-25 |
 
 
 ### Video Tools
