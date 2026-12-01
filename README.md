@@ -858,7 +858,6 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
-| 🧳 | [CobbleSteps](https://cobblesteps.app) | Travel journal for iPhone and iPad that finds your past trips in your photo library and keeps the journal in private iCloud. | Lifetime **$39.99** (was $79.99), one-time purchase, no code needed. Dec 1–5, 2026 ([App Store](https://apps.apple.com/app/apple-store/id6797855237?pt=128429219&ct=dealslist&mt=8)) | 2026-12-05 |
 | 🎄 | [Jubs](https://www.tryjubs.com/black-friday) | Animated holiday widgets for iPhone and iPad Home Screen and StandBy: snow globes, glowing pumpkins and festive scenes. | **33% OFF** the one-time Premium unlock (US$2.99 → US$1.99), no subscription, no code, automatic in-app discount. US pricing; local prices vary. Starts on 2026-11-27 | 2026-11-30 |
 | 📚 | [Book Reading Habit](https://apps.apple.com/app/id6742913266) | Reading tracker for iPhone, iPad and Mac: time sessions, keep a streak and save notes. | **55% OFF** Lifetime Pro ($44.99 → $19.99), no code needed | 2026-11-30 |
 | 🌿 | [Fern](https://elevenapril.com/staghornpal) | Growth journal for plant collectors with photo timelines, care logs and lineage trees for pups and divisions. | **30% OFF** Lifetime ($49.99 → $34.99) with code **BLACKFRIDAY** | 2026-11-30 |
@@ -893,6 +892,8 @@ Free & open-source.
 | 🔤 | [French for Kids - Alphabet](https://apps.apple.com/app/id6754666024) | Teaches children the French alphabet through play, with native voices, guided tracing, games and a progress report for parents. No ads. | Cyber Monday: USD 9.99 lifetime in-app purchase, regularly USD 29.99. Free download; no code needed. US pricing; local prices vary. | 2026-12-02 |
 | 🔤 | [Spanish for Kids - Alphabet](https://apps.apple.com/app/id6754665969) | Teaches children the Spanish alphabet through play, with native voices, guided tracing, games and a progress report for parents. No ads. | Cyber Monday: USD 9.99 lifetime in-app purchase, regularly USD 29.99. Free download; no code needed. US pricing; local prices vary. | 2026-12-02 |
 | 🌙 | [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/) | Western astrology app for iPhone and Android: your exact birth chart from NASA JPL's DE442 ephemeris, compatibility (synastry), horary, astrocartography and an AI astrologer that reads your full chart. [App Store](https://apps.apple.com/app/id6767671795) · [Google Play](https://play.google.com/store/apps/details?id=com.shymea.app) | **33% OFF the first year** of Premium yearly (US$89.99 → US$59.99 on iPhone, US$60.29 on Android; then US$89.99/year). New subscribers, applied automatically in the App Store and Google Play, no code. US pricing; local prices vary. | 2026-12-02 |
+| 🧳 | [CobbleSteps](https://cobblesteps.app) | Travel journal for iPhone and iPad that finds your past trips in your photo library and keeps the journal in private iCloud. | Lifetime **$39.99** (was $79.99), one-time purchase, no code needed. Dec 1–5, 2026 ([App Store](https://apps.apple.com/app/apple-store/id6797855237?pt=128429219&ct=dealslist&mt=8)) | 2026-12-05 |
+
 
 
 ### Other
