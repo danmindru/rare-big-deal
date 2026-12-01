@@ -574,6 +574,7 @@ Free & open-source.
 | 🧹 | [Sweepvault](https://macappkit.com/sweepvault/) | Mac cleaner that removes only what is certainly safe, shows everything first, and keeps personal files in a 30-day undo vault. Pro adds file recovery and Time Machine search. | **40% OFF** Sweepvault Pro: lifetime $17.99 (usually $29.99) or first year $7.79 (usually $12.99) with code **BF2026** | 2026-12-03 |
 | 🌊 | [Loadtide](https://macappkit.com/loadtide/) | Download manager for Mac with up to 32 connections per file, resume after sleep or Wi-Fi loss, and extensions for Safari, Chrome, Edge, Brave and Arc. | **40% OFF** Loadtide Pro: lifetime $8.99 (usually $14.99) or first year $4.19 (usually $6.99) with code **BF2026** | 2026-12-03 |
 | 🌿 | [Copyfern](https://copyfern.com) | Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection. macOS 14+. One-time licence. | **35% OFF** the lifetime licence ($19.99 → $12.99) with code **CPFBF2026** | 2026-12-04 |
+| 🧰 | [MightyBench](https://mightybench.com) | 105 private tools for Mac in one app: convert, compress and edit PDFs, images, video and audio, plus screen capture, OCR and developer tools. Everything runs on your Mac. One-time purchase. | **25% OFF** every plan with code **HOLIDAY25**, applied automatically at checkout: 1 Mac ~~$19~~ **$14.25**, 3 Macs ~~$29~~ **$21.75**, 5 Macs ~~$39~~ **$29.25**, team plans too | 2026-12-31 |
 
 
 ### Design Tools
