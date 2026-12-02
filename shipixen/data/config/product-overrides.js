@@ -2378,5 +2378,30 @@ module.exports = {
       logo: 'public/static/images/overrides/a-hallow-harvest/logo.png',
       ogImage: 'public/static/images/overrides/a-hallow-harvest/og-image.png',
     },
+    // Official og:image (1200x630). The logo is the official apple-touch-icon (180x180).
+    'mightybench': {
+      logo: 'public/static/images/overrides/mightybench/logo.png',
+      ogImage: 'public/static/images/overrides/mightybench/og-image.png',
+    },
+    // Official og:image (2400x1260 JPEG resized to 1600x840, saved as PNG). The logo is the official apple-touch-icon (180x180).
+    'dropstab-api': {
+      logo: 'public/static/images/overrides/dropstab-api/logo.png',
+      ogImage: 'public/static/images/overrides/dropstab-api/og-image.png',
+    },
+    // Official og:image (1200x630). The logo is the official site icon (192x192).
+    'molyin': {
+      logo: 'public/static/images/overrides/molyin/logo.png',
+      ogImage: 'public/static/images/overrides/molyin/og-image.png',
+    },
+    // Official og:image (1200x630). The logo is the official Fillhand header mark (284x284; the site favicon is the generic macappkit "mk").
+    'fillhand': {
+      logo: 'public/static/images/overrides/fillhand/logo.png',
+      ogImage: 'public/static/images/overrides/fillhand/og-image.png',
+    },
+    // Banner is a screenshot of the official website (the site og:image is a 660x1434 portrait showcase). The logo is the official App Store icon (512x512).
+    'cobblesteps': {
+      logo: 'public/static/images/overrides/cobblesteps/logo.png',
+      ogImage: 'public/static/images/overrides/cobblesteps/og-image.png',
+    },
   },
 };
