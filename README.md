@@ -253,6 +253,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🎵 | [AI Music Generator](https://beatmuse.io/) | BeatMuse turns text or lyrics into vocal tracks and instrumentals. | Free welcome credits; standard allowance, not a limited-time discount | Not specified |
 
 
 [⬆️ All categories](#table-of-contents)
