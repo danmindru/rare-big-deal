@@ -862,6 +862,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🎯 | [DartCounter Pro: Scoreboard](https://apps.apple.com/app/id6843006132) | Offline, ad-free X01 & Cricket darts scoreboard for iPhone and iPad with 10-level DartBot, pro checkout routes, referee caller, voice scoring, and 4 training drills. [Support](https://dartcounter.aieffectlab.com/support/) | **100% OFF** Lifetime Pro IAP ($14.99 → $0.00 FREE), no subscription, no code needed — open the Pro screen in-app and confirm $0.00 before Dec 15 (00:00 PST / 08:00 UTC). | 2026-12-15 |
 | 🎄 | [Jubs](https://www.tryjubs.com/black-friday) | Animated holiday widgets for iPhone and iPad Home Screen and StandBy: snow globes, glowing pumpkins and festive scenes. | **33% OFF** the one-time Premium unlock (US$2.99 → US$1.99), no subscription, no code, automatic in-app discount. US pricing; local prices vary. Starts on 2026-11-27 | 2026-11-30 |
 | 📚 | [Book Reading Habit](https://apps.apple.com/app/id6742913266) | Reading tracker for iPhone, iPad and Mac: time sessions, keep a streak and save notes. | **55% OFF** Lifetime Pro ($44.99 → $19.99), no code needed | 2026-11-30 |
 | 🌿 | [Fern](https://elevenapril.com/staghornpal) | Growth journal for plant collectors with photo timelines, care logs and lineage trees for pups and divisions. | **30% OFF** Lifetime ($49.99 → $34.99) with code **BLACKFRIDAY** | 2026-11-30 |
