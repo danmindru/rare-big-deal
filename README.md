@@ -747,6 +747,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| ✍️ | [VeloSign: Fill & Sign PDF](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528) | Private on-device PDF signer, form filler, scanner, and Wi-Fi PC transfer tool for iPhone with 24 signature fonts, 1-tap autofill profiles, and SHA-256 audit certificates. Zero cloud uploads. [Website](https://velosign.pages.dev/) | **100% OFF** Lifetime Pro IAP ($49.99 → $0.00 FREE), no subscription, no code needed — open the Pro screen in-app and confirm $0.00 before Dec 17 (00:00 PST / 08:00 UTC). | 2026-12-17 |
 | 📍 | [Pinvoy](https://appsbymo.app/pinvoy/) | Opens any shared map link, from Google Maps, Waze, Apple Maps and more, at the exact place in the navigation app you drive with. | **50% OFF** on the App Store (iPhone) ~~$2.99~~ $1.49, no code. Nov 9 - Dec 1, 2026 | 2026-12-01 |
 | 🗓️ | [Margin](https://appsbymo.app/margin/) | Menu-bar day planner: type a plain sentence and it becomes an Apple Reminder or Calendar event on a live day timeline. | **50% OFF** with code **BLACKFRIDAY** at appsbymo.app (regular $9.99); Mac App Store ~~$9.99~~ $4.99, no code. Nov 9 - Dec 1, 2026 | 2026-12-01 |
 | 🔖 | [Yonder](https://appsbymo.app/yonder/) | Your bookmarks and open tabs in the address bar you already use, then the real site, with no ads; plus a bookmark keyboard for iPhone. | **50% OFF** with code **BLACKFRIDAY** at appsbymo.app (regular $14.99). Nov 9 - Dec 1, 2026 | 2026-12-01 |
@@ -799,6 +800,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🎬 | [CueLens: Floating Teleprompter](https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198) | Floating Picture-in-Picture teleprompter and 4K creator studio for iPhone that hovers over TikTok, Reels, YouTube, CapCut, or Zoom with on-device voice-follow, AirPods control, and auto-synced burn-in captions / .SRT export. [Website](https://cuelens.pages.dev/) | **100% OFF** Lifetime Pro IAP ($69.99 → $0.00 FREE), no subscription, no code needed — open the Pro screen in-app and confirm $0.00 before Dec 17 (00:00 PST / 08:00 UTC). | 2026-12-17 |
 | 📸 | [BatchMark - Photo Watermark](https://batchmark.dispatchcat.com/en/) | Batch-add watermarks, frames and borders to photos on iPhone and iPad, then export them all at once. | **50% OFF** Lifetime ($79.99 → $39.99), bought in the app. [Holiday sale](https://batchmark.dispatchcat.com/en/holiday-sale/) · [App Store](https://apps.apple.com/us/app/batchmark-photo-watermark/id6759683285). Starts on 2026-11-15 | 2026-12-25 |
 | 🖼️ | [Digital Photo Frame App](https://www.digitalphotoframeapp.com/) | Turn your device into a powerful Smart Photo Frame. For iOS, iPadOS, macOS and tvOS. | **50% OFF** yearly ($19.99 → $9.99 USD) No code required. Starts on 2026-11-27 | 2026-12-01 |
 | 📷 | [Photo Booth App](https://thephotoboothapp.com/) | Turn your iPhone or iPad into a photo booth for events. | **50% OFF** ($99.99 → $49.99 USD) No code required. Starts on 2026-11-27 | 2026-12-01 |
@@ -862,6 +864,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🐱 | [MeowChat: Cat Translator & Toy](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971) | AI-assisted cat meow translator, interactive cat soundboard, and daily feline mood & behavior log for iPhone and iPad. | **100% OFF** Lifetime Remove Ads IAP ($4.99 → $0.00 FREE), permanently removes interstitial and rewarded video ads (separate from optional VIP subscription) — open the Profile tab and confirm $0.00 before Dec 17 (00:00 PST / 08:00 UTC). | 2026-12-17 |
 | 🎄 | [Jubs](https://www.tryjubs.com/black-friday) | Animated holiday widgets for iPhone and iPad Home Screen and StandBy: snow globes, glowing pumpkins and festive scenes. | **33% OFF** the one-time Premium unlock (US$2.99 → US$1.99), no subscription, no code, automatic in-app discount. US pricing; local prices vary. Starts on 2026-11-27 | 2026-11-30 |
 | 📚 | [Book Reading Habit](https://apps.apple.com/app/id6742913266) | Reading tracker for iPhone, iPad and Mac: time sessions, keep a streak and save notes. | **55% OFF** Lifetime Pro ($44.99 → $19.99), no code needed | 2026-11-30 |
 | 🌿 | [Fern](https://elevenapril.com/staghornpal) | Growth journal for plant collectors with photo timelines, care logs and lineage trees for pups and divisions. | **30% OFF** Lifetime ($49.99 → $34.99) with code **BLACKFRIDAY** | 2026-11-30 |
