@@ -747,6 +747,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🎨 | [DrawLesson: AR Drawing Sketch](https://apps.apple.com/us/app/drawlesson-ar-drawing-sketch/id6751968283) | Step-by-step guided drawing studio with AR camera paper tracing, Text-to-Tutorial AI step breakdowns, and printable A4 worksheets. [Website](https://drawlesson.com/) | **1-Month Free Pro Offer Code** `DRAWLESSONFREE` (500 redemptions; [Direct Redeem](https://apps.apple.com/redeem?ctx=offercodes&id=6751968283&code=DRAWLESSONFREE); expires Dec 18, 2026 — 1 month free, not lifetime). | 2026-12-18 |
 | 📍 | [Pinvoy](https://appsbymo.app/pinvoy/) | Opens any shared map link, from Google Maps, Waze, Apple Maps and more, at the exact place in the navigation app you drive with. | **50% OFF** on the App Store (iPhone) ~~$2.99~~ $1.49, no code. Nov 9 - Dec 1, 2026 | 2026-12-01 |
 | 🗓️ | [Margin](https://appsbymo.app/margin/) | Menu-bar day planner: type a plain sentence and it becomes an Apple Reminder or Calendar event on a live day timeline. | **50% OFF** with code **BLACKFRIDAY** at appsbymo.app (regular $9.99); Mac App Store ~~$9.99~~ $4.99, no code. Nov 9 - Dec 1, 2026 | 2026-12-01 |
 | 🔖 | [Yonder](https://appsbymo.app/yonder/) | Your bookmarks and open tabs in the address bar you already use, then the real site, with no ads; plus a bookmark keyboard for iPhone. | **50% OFF** with code **BLACKFRIDAY** at appsbymo.app (regular $14.99). Nov 9 - Dec 1, 2026 | 2026-12-01 |
@@ -799,6 +800,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🎞️ | [All To Live-Live Wallpapers](https://apps.apple.com/us/app/all-to-live-live-wallpapers/id6758519585) | Turn videos & GIFs into iPhone Live Photos and dynamic lock screen wallpapers with AI Motion Effects (portrait 3D Hitchcock zoom, Bounce, Flowing, Swing) & batch editing. [Website](https://livephotoconvert.com/) | **100% OFF** Lifetime Pro IAP ($8.99 → $0.00 FREE) — open the paywall and select **Pro Life Time ($0.00)** before Dec 18 (00:00 PST / 08:00 UTC). | 2026-12-18 |
 | 📸 | [BatchMark - Photo Watermark](https://batchmark.dispatchcat.com/en/) | Batch-add watermarks, frames and borders to photos on iPhone and iPad, then export them all at once. | **50% OFF** Lifetime ($79.99 → $39.99), bought in the app. [Holiday sale](https://batchmark.dispatchcat.com/en/holiday-sale/) · [App Store](https://apps.apple.com/us/app/batchmark-photo-watermark/id6759683285). Starts on 2026-11-15 | 2026-12-25 |
 | 🖼️ | [Digital Photo Frame App](https://www.digitalphotoframeapp.com/) | Turn your device into a powerful Smart Photo Frame. For iOS, iPadOS, macOS and tvOS. | **50% OFF** yearly ($19.99 → $9.99 USD) No code required. Starts on 2026-11-27 | 2026-12-01 |
 | 📷 | [Photo Booth App](https://thephotoboothapp.com/) | Turn your iPhone or iPad into a photo booth for events. | **50% OFF** ($99.99 → $49.99 USD) No code required. Starts on 2026-11-27 | 2026-12-01 |
