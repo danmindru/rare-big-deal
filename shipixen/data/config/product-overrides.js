@@ -900,11 +900,6 @@ module.exports = {
       logo: 'public/static/images/overrides/snapapp/logo.png',
       ogImage: 'public/static/images/overrides/snapapp/og-image.png',
     },
-    // Official og:image and official icon.
-    fadeclock: {
-      logo: 'public/static/images/overrides/fadeclock/logo.png',
-      ogImage: 'public/static/images/overrides/fadeclock/og-image.png',
-    },
     // usetantra.com links a 64px icon. This is the official 180px apple-touch icon.
     // The banner is the official 1200x630 opengraph image.
     tantra: {
