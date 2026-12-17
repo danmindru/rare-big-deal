@@ -2403,5 +2403,75 @@ module.exports = {
       logo: 'public/static/images/overrides/cobblesteps/logo.png',
       ogImage: 'public/static/images/overrides/cobblesteps/og-image.png',
     },
+    // Official logo (192x192) and share image (1200x630).
+    'useful-mac-apps-mega-pack': {
+      logo: 'public/static/images/overrides/useful-mac-apps-mega-pack/logo.png',
+      ogImage: 'public/static/images/overrides/useful-mac-apps-mega-pack/og-image.png',
+    },
+    // Official logo (512x512) and share image (1200x630).
+    mopup: {
+      logo: 'public/static/images/overrides/mopup/logo.png',
+      ogImage: 'public/static/images/overrides/mopup/og-image.png',
+    },
+    // Official logo (1024x1024) and share image (1200x630).
+    blackout: {
+      logo: 'public/static/images/overrides/blackout/logo.png',
+      ogImage: 'public/static/images/overrides/blackout/og-image.png',
+    },
+    // Official logo (180x180) and share image (1200x630).
+    transcriptyt: {
+      logo: 'public/static/images/overrides/transcriptyt/logo.png',
+      ogImage: 'public/static/images/overrides/transcriptyt/og-image.png',
+    },
+    // Official logo (180x180) and share image (1200x630).
+    ofox: {
+      logo: 'public/static/images/overrides/ofox/logo.png',
+      ogImage: 'public/static/images/overrides/ofox/og-image.png',
+    },
+    // Official logo (256x256) and share image (1200x630).
+    sendtern: {
+      logo: 'public/static/images/overrides/sendtern/logo.png',
+      ogImage: 'public/static/images/overrides/sendtern/og-image.png',
+    },
+    // Official logo (192x192) and share image (1200x630).
+    'taskade-genesis': {
+      logo: 'public/static/images/overrides/taskade-genesis/logo.png',
+      ogImage: 'public/static/images/overrides/taskade-genesis/og-image.png',
+    },
+    // Official logo (512x512) and share image (1200x630).
+    unmiss: {
+      logo: 'public/static/images/overrides/unmiss/logo.png',
+      ogImage: 'public/static/images/overrides/unmiss/og-image.png',
+    },
+    // Official logo (512x512) and share image (1200x630).
+    lailens: {
+      logo: 'public/static/images/overrides/lailens/logo.png',
+      ogImage: 'public/static/images/overrides/lailens/og-image.png',
+    },
+    // Official logo (512x512) and share image (1200x630).
+    tritake: {
+      logo: 'public/static/images/overrides/tritake/logo.png',
+      ogImage: 'public/static/images/overrides/tritake/og-image.png',
+    },
+    // Official logo (1024x1024) and share image (1200x630).
+    ismoke: {
+      logo: 'public/static/images/overrides/ismoke/logo.png',
+      ogImage: 'public/static/images/overrides/ismoke/og-image.png',
+    },
+    // Official logo (512x512) and share image (1200x630).
+    squatpulse: {
+      logo: 'public/static/images/overrides/squatpulse/logo.png',
+      ogImage: 'public/static/images/overrides/squatpulse/og-image.png',
+    },
+    // Official logo (512x512) and share image (1200x630).
+    'steady-glp-1-tracker': {
+      logo: 'public/static/images/overrides/steady-glp-1-tracker/logo.png',
+      ogImage: 'public/static/images/overrides/steady-glp-1-tracker/og-image.png',
+    },
+    // Official logo (512x512) and share image (1200x630).
+    'skylight-your-weather': {
+      logo: 'public/static/images/overrides/skylight-your-weather/logo.png',
+      ogImage: 'public/static/images/overrides/skylight-your-weather/og-image.png',
+    },
   },
 };
