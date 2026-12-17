@@ -253,6 +253,7 @@ Free & open-source.
 
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
+| 🏗️ | [Taskade Genesis](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a working app. Describe a CRM, a client portal, an invoice tracker, or a booking page. Taskade builds it and hosts it. | **30% OFF** the first year of a yearly plan for new subscribers with code **CYBER**. Type **CYBER** at checkout on https://www.taskade.com/pricing | 2026-12-31 |
 
 
 [⬆️ All categories](#table-of-contents)
