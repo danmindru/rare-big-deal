@@ -578,6 +578,7 @@ Free & open-source.
 | 🌿 | [Copyfern](https://copyfern.com) | Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection. macOS 14+. One-time licence. | **35% OFF** the lifetime licence ($19.99 → $12.99) with code **CPFBF2026** | 2026-12-04 |
 | 🧰 | [MightyBench](https://mightybench.com) | 105 private tools for Mac in one app: convert, compress and edit PDFs, images, video and audio, plus screen capture, OCR and developer tools. Everything runs on your Mac. One-time purchase. | **25% OFF** every plan with code **HOLIDAY25**, applied automatically at checkout: 1 Mac ~~$19~~ **$14.25**, 3 Macs ~~$29~~ **$21.75**, 5 Macs ~~$39~~ **$29.25**, team plans too | 2026-12-31 |
 | 🕰️ | [Astrolinks](https://astrolinks.org/pricing/#invite=FNDR2026) | Automatic time tracking by client for Mac and Windows: writes your end-of-day client reports and invoices, no screenshots. | **30% OFF** Pro or Team monthly for as long as you stay with code **FNDR2026** (founding price, first 20 subscribers, applied automatically): Pro ~~$9~~ **$6.30**/month. Free plan and 7-day Pro trial, no card | 2026-12-31 |
+| 📦 | [Useful Mac Apps Mega Pack](https://usefulmacapps.com/mega-pack) | Five native Mac apps for notes, offline email search, tasks, web apps in a side panel, and everyday fixes. 7-day free trial of each, no subscription. | **42% OFF** buying them separately: $34.99 once for all five ($59.95 → $34.99), no code needed | 2027-01-15 |
 
 
 ### Design Tools
