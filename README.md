@@ -1131,6 +1131,7 @@ Free & open-source.
 | 🧩 | [StoicSoft](https://stoicsoft.com/pricing) | Twelve local-first desktop apps for one-person businesses (coding, design, marketing, video, files, AI and more). Buy once, bring your own AI. | **50% OFF** any single app's Pro licence ($29 → $14.50) with code **BFDEALS50**, or **30% OFF** any bundle (StoicSoft Complete, all 12 apps: $199 → $139.30) with code **BFDEALSBUNDLE30** | 2026-11-29 |
 | 🐶 | [Voxipaw](https://voxipaw.kionesis.com/) | Focus timer with a voxel pet that grows up with every minute you focus: a puppy, kitten, bunny, capybara, otter or crocodile, with a home that grows too. Free in the browser, no account. | **Half price** Lifetime Plus ($99.99 → **$49**), applied automatically, no code needed | 2026-12-01 |
 | 🔐 | [PureVPN](https://identity.purevpn.com/bfcm) | VPN for Windows, Mac, iPhone, Android and Linux, 10 devices, 80+ locations. The Black Friday plan adds a tracker blocker, password manager, data broker removal and dark web monitoring. | **92% OFF** the 1-year plan: $19.95 for the first year ($1.66/mo), no code needed, 31-day money-back guarantee | 2026-11-30 |
+| 🔖 | [WebCull](https://webcull.com/offers) | Organize research links in folders, search saved page content and share a Collection by URL. | **50% OFF** Lifetime Premium ($299 to $149) or 5 years ($150 to $75). One payment, for yourself or as a gift. | 2026-12-31 |
 
 
 [⬆️ All categories](#table-of-contents)
