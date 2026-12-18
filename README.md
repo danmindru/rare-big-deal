@@ -869,6 +869,7 @@ Free & open-source.
 | 🚭 | [iSmoke](https://ismoke.pixelmatelabs.com) | A quit plan that adapts to your good days and bad days: cut down a little at a time (taper) or quit at once on a day you choose (cold turkey). Counts down to your next cigarette; a slip is logged, not punished. iPhone, Apple Watch and Android. | **First year $49.99** (then $62.99/year) with code **RBDISMOKE**, entered in the app on the plans screen. New subscribers. | 2027-03-31 |
 | 🏋️ | [SquatPulse](https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192) | iPhone squat counter that counts reps automatically with the phone in your pocket or on camera. Free to download. | **80% OFF** Lifetime Pro $9.99 → $1.99 with code `GOODREVIEW`. Redeem via the gift button at the top-right of the paywall, or in the App Store. | 2026-12-31 |
 | 💉 | [Steady: GLP-1 Tracker](https://apps.apple.com/app/id6761083351) | GLP-1 tracker that logs your dose, shot day, water and protein. Tracking is free with no ads. | **50% OFF** Premium Lifetime (one-time in-app purchase), no code needed. | 2027-01-01 |
+| 🌱 | [Healia: Sleep Score & Recovery](https://apps.apple.com/app/id6812623223) | Daily recovery score from Apple Health sleep, HRV, resting heart rate and SpO2, with body age, snoring recording and Apple Watch support. On-device, no account. By Wing. | **100% OFF** Lifetime ($12.99 → $0), no code needed. Dec 26-27, 2026, excluding Asia-Pacific | 2026-12-27 |
 
 
 ### Hobby & Lifestyle
