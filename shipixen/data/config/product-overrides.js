@@ -2473,5 +2473,20 @@ module.exports = {
       logo: 'public/static/images/overrides/skylight-your-weather/logo.png',
       ogImage: 'public/static/images/overrides/skylight-your-weather/og-image.png',
     },
+    // Official logo (512x512) and share image (1200x630).
+    'mac-toolkit': {
+      logo: 'public/static/images/overrides/mac-toolkit/logo.png',
+      ogImage: 'public/static/images/overrides/mac-toolkit/og-image.png',
+    },
+    // Official logo (512x512) and share image (1200x630).
+    'healia-sleep-score-recovery': {
+      logo: 'public/static/images/overrides/healia-sleep-score-recovery/logo.png',
+      ogImage: 'public/static/images/overrides/healia-sleep-score-recovery/og-image.png',
+    },
+    // Official logo (48x48) and share image (1200x630).
+    webcull: {
+      logo: 'public/static/images/overrides/webcull/logo.png',
+      ogImage: 'public/static/images/overrides/webcull/og-image.png',
+    },
   },
 };
