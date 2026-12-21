@@ -900,11 +900,6 @@ module.exports = {
       logo: 'public/static/images/overrides/snapapp/logo.png',
       ogImage: 'public/static/images/overrides/snapapp/og-image.png',
     },
-    // Official og:image and official icon.
-    fadeclock: {
-      logo: 'public/static/images/overrides/fadeclock/logo.png',
-      ogImage: 'public/static/images/overrides/fadeclock/og-image.png',
-    },
     // usetantra.com links a 64px icon. This is the official 180px apple-touch icon.
     // The banner is the official 1200x630 opengraph image.
     tantra: {
@@ -2487,6 +2482,12 @@ module.exports = {
     webcull: {
       logo: 'public/static/images/overrides/webcull/logo.png',
       ogImage: 'public/static/images/overrides/webcull/og-image.png',
+    },
+    // bundlewp.com/complete-business-software-bundle/ publishes a 1200x1200 share image for an unrelated product.
+    // The logo is the official 192px icon. The banner is a 1200x630 screenshot of the deal page.
+    bundlewp: {
+      logo: 'public/static/images/overrides/bundlewp/logo.png',
+      ogImage: 'public/static/images/overrides/bundlewp/og-image.png',
     },
   },
 };
