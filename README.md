@@ -873,6 +873,7 @@ Free & open-source.
 | 🏋️ | [SquatPulse](https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192) | iPhone squat counter that counts reps automatically with the phone in your pocket or on camera. Free to download. | **80% OFF** Lifetime Pro $9.99 → $1.99 with code `GOODREVIEW`. Redeem via the gift button at the top-right of the paywall, or in the App Store. | 2026-12-31 |
 | 💉 | [Steady: GLP-1 Tracker](https://apps.apple.com/app/id6761083351) | GLP-1 tracker that logs your dose, shot day, water and protein. Tracking is free with no ads. | **50% OFF** Premium Lifetime (one-time in-app purchase), no code needed. | 2027-01-01 |
 | 🌱 | [Healia: Sleep Score & Recovery](https://apps.apple.com/app/id6812623223) | Daily recovery score from Apple Health sleep, HRV, resting heart rate and SpO2, with body age, snoring recording and Apple Watch support. On-device, no account. By Wing. | **100% OFF** Lifetime ($12.99 → $0), no code needed. Starts on 2026-12-26 (Dec 26–27, 2026, excluding Asia-Pacific) | 2026-12-27 |
+| 😴 | [Undersleep](https://apps.apple.com/app/apple-store/id6803688584?pt=129192922&ct=rbd&mt=8) | How Underslept are you? iPhone and Apple Watch app that shows your last two weeks of sleep in one number | **50% OFF** the One-Time Unlock, no code needed | 2027-01-10 |
 
 
 ### Hobby & Lifestyle
