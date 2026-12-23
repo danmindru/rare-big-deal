@@ -997,6 +997,7 @@ Free & open-source.
 | ✨ | [holoform](https://holoform.cc/pricing?promo=BLACKFRIDAY) | Browser studio for layered trading cards and photocards with 3D holographic/foil previews, 300 DPI layout exports, and AI line art. | **20% OFF** all one-time AI credit packs + **10% extra bonus credits** automatically with code **BLACKFRIDAY** (Nov 26 - Dec 1, 2026) | 2026-12-01 |
 | 🏠 | [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser. | **35% OFF** Starter yearly ($228 → $149 a year), no code needed (Nov 24 - Dec 1, 2026) | 2026-12-01 |
 | 🎨 | [Draw3D](https://draw3d.online/pricing) | Web-based AI 2D & 3D studio: place labeled spatial region boxes on a blank canvas, upload a rough sketch, or import a 3D blockout to render photorealistic visuals and cinematic video with exact placement. | **30% OFF** all plans (Starter ~~$9~~ **$6.30/mo**, Basic ~~$15~~ **$10.50/mo**, Pro ~~$39~~ **$27.30/mo**; also applies to yearly plans) with code **CYBER30** (auto-applied at checkout). | 2026-12-01 |
+| 🎮 | [SpriteAI.io](https://spriteai.io/christmas-sale) | Generate 2D sprite animations and tilesets for game engines. | **15% off first year on Starter/Pro/Studio annual plans** and a $19 Holiday Pack (800 non-expiring credits, one per workspace). Ends Jan 6, 2027 23:59 UTC. | 2027-01-06 |
 
 
 ### Video Tools
