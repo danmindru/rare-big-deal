@@ -1437,6 +1437,7 @@ Free & open-source.
 | ✨ | [CodedVisuals](https://codedvisuals.com) | Coded visual and illustration components for React and shadcn/ui, plus AI skills agents can build with. | **Up to 40% OFF**, code auto-applied on the site. Starts on 2026-11-23 | 2026-12-01 |
 | 🚀 | [ShipReady 2026](https://sprintcraft-studio.netlify.app/shipready/) | 5 single-file HTML/Tailwind SaaS landing page templates + 25-pt CRO Playbook. | **61% OFF** ($19 instead of $49), no code needed. | 2026-12-01 |
 | 🛍️ | [ShadcnStore](https://shadcnstore.com/pricing) | Production-ready shadcn/ui blocks, pages and templates on Base UI, installed with the shadcn CLI, plus a Figma kit. One-time payment, lifetime updates. | **40% OFF** every plan and template, no code needed: Starter ~~$99~~ $59, Pro ~~$149~~ $89, Team ~~$349~~ $209 | 2026-12-01 |
+| 📈 | [ssych](https://ssych.com/library/pricing) | React and shadcn/ui components for trading, fintech and dashboard screens: 110 free, 28 Pro and 15 full screens. | **40% OFF** lifetime all access, one payment ($239 → $143.40), no code needed | 2026-12-31 |
 
 [⬆️ All categories](#table-of-contents)
 
