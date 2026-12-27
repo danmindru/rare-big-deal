@@ -1042,6 +1042,7 @@ Free & open-source.
 | - | - | - | - | - |
 | 💬 | [Textmock](https://textmock.com/pricing) | Make iMessage-style conversation mockups on the web or Mac and save them as images or videos. | **50% OFF** Textmock Pro for your first 12 months with code **TEXTMOCKBF26**: ~~$5~~ **$2.50**/month, new subscribers | 2026-12-02 |
 | 🎨 | [Krevaya](https://krevaya.com/black-friday/) | Social media studio and scheduler: design images, carousels and videos in a layered editor, then review and schedule them to 34 channels from one calendar. | **Lifetime deal** for the first 100 buyers, one payment: Essentials **$199** (regular $19/month), Plus with Krevaya AI **$499** (regular $29/month), until 2026-11-30. Or **30% OFF** the first year of any monthly or annual plan, no code needed. | 2026-12-04 |
+| 🧱 | [CADCraft](https://cadcraft.org/) | Free, open-source 2D CAD application for precision drafting, technical documentation, and AI-assisted automation on desktop and web. | Free to start and open-source |  |
 
 
 [⬆️ All categories](#table-of-contents)
