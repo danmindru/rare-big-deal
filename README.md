@@ -835,6 +835,7 @@ Free & open-source.
 | 📱 | [Atzuno: Photo & Video Cleaner](https://www.atzuno.com/phone/) | Frees iPhone storage safely: duplicates, blurry photos, old screenshots and big videos, with the space each clean-up frees shown first. | **50% OFF** the one-time purchase (€15.99 → €7.99), in the app, no code | 2026-12-06 |
 | 📷 | [LaiLens](https://apps.apple.com/us/app/dual-camera-multicam-lailens/id6791878094) | iPhone dual-camera app that records your reaction and the scene in front of you at the same time. Free to download. | **95% OFF** Lifetime Pro $59.99 → $2.99 with code `LAILENSPRO`. Redeem in app: open the paywall and tap Redeem Code. | 2026-12-31 |
 | 🎬 | [TriTake](https://apps.apple.com/us/app/tritake-vlog-teleprompter/id6837666594) | iPhone vlog camera that records vertical, wide and square video in one take, with a teleprompter. Free to download. | **93% OFF** Lifetime Pro $39.99 → $2.99 with code `TRITAKEPROLIFETIME`. Redeem in app via the paywall Redeem Code button. | 2026-12-31 |
+| 🔢 | [StatVisor](https://app-as-a-trick-props.pages.dev/power-level-scanner/offer/) | Give friends or pets fake power levels and share a 3-second reveal on iPhone or iPad. | **50% OFF** lifetime Pro (US $1.99 → $0.99) with **CATWINS**. First in-app purchase only, while supplies last. Local prices vary. | 2027-01-11 |
 
 
 ### Health & Fitness
