@@ -751,6 +751,7 @@ Free & open-source.
 | 🗒️ | [FiveNotes Mobile](https://www.apptorium.com/fivenotes/mobile) | Five focused notes on iPhone, iPad and Apple Watch, with Markdown, themes, backups, Shortcuts and iCloud sync. | **25% OFF** one-time purchase ($3.99 → $2.99), no code needed | 2026-12-06 |
 | 🗒️ | [Note](https://apps.apple.com/app/note/id1602765272) | For iPhone & iPad. Keep what you really care about in focus with this mini notes app & widget. It’s like a pinned note in its own app. | **40% OFF** One-time purchase: $4.99 → $2.99 | 2026-12-01 |
 | 🍃 | [Nearleaf](https://nearleaf.page) | A note app with just one note: open it and start typing, or doodle on the page beside it. Free on iPhone, iPad, Android, Mac and the web. Pro syncs your note between your devices, encrypted before it leaves. | **33% OFF** your first year of Pro Yearly ($14.99 → $9.99, then $14.99 a year). No code needed: new subscribers see the sale right in the app. | 2026-11-30 |
+| 📐 | [TrueVial: Bubble Level Tool](https://apps.apple.com/us/app/truevial-bubble-level-tool/id6852155103) | 12-in-1 machined precision bubble level, camera laser crosshair, frame symmetry guides, 2D/3D angle finder, protractor, metal detector, barometer, compass & ruler. Zero ads, 100% on-device. | **100% OFF Lifetime Pro IAP ($29.99 → $0.00)**, Family Sharing supported, 174 non-CN regions. | 2027-01-01 |
 
 
 ### Productivity
