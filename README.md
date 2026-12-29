@@ -1096,6 +1096,7 @@ Free & open-source.
 | 🎬 | [Screen Studio](https://screen.studio/) | Professional screen recorder for Mac that adds automatic zooms, smooth cursor motion, captions and camera layouts to demos and tutorials. | **40% OFF** the first year with code **BLACKFRIDAY26** | 2026-11-28 |
 | 🎚️ | [Sound Contour](https://novafieldstudio.com/soundcontour/) | System-wide equalizer for Mac with no audio driver to install: bass and treble, 10-band graphic and parametric EQ, 42 presets, and a preset for each pair of headphones and each app. iPhone and iPad remote included. | **20% OFF** the one-time Pro unlock on the Mac App Store: ~~$9.99~~ **$7.99**, no code needed. 7-day free trial, no credit card. | 2026-11-30 |
 | 🎛️ | [Align](https://alignbynetlco.com/) | Measure and tune any sound system with a mic and a laptop: RTA, SPL meter, delay finder, crossover and EQ with a reason for every filter. Opens in Chrome or Edge. RTA and SPL meter free, no account. | **10% OFF** Align Pro, one payment, no subscription: ~~US$199~~ **US$179**, no code needed. Cyber Week. | 2026-12-06 |
+| 🎹 | [Arrangement Engine](https://dystorecords.com/products/arrangement-engine) | Rule-based, AI-assisted dance MIDI arrangement plugin and standalone app. | **40% OFF** one-time purchase, $49 → $29.40 before tax, applied at checkout | 2027-01-05 |
 
 
 ### Marketing
