@@ -614,6 +614,7 @@ Free & open-source.
 | ⌨️ | [Keystro](https://keystro.app) | Shows your keystrokes on screen, highlights the cursor and plays mechanical keyboard sounds, for presentations, tutorials and streams. For macOS and Windows. | **30% OFF** one-time with code **BFKEYSTRO26** (auto-applied): Standard $6.99 → $4.89, Extended $14 → $9.80, Team $39 → $27.30. Lifetime access, 7-day money-back guarantee | 2026-12-04 |
 | 🎬 | [Screen Studio](https://screen.studio/) | Professional screen recorder for Mac that adds automatic zooms, smooth cursor motion, captions and camera layouts to demos and tutorials. | **40% OFF** the first year with code **BLACKFRIDAY26** | 2026-11-28 |
 | 🖼 | [ProPixel](https://propixel.app) | Mac app that resizes, converts and optimises images for websites, shops and social media. Processing stays on your Mac. One-time purchase. | **About 70% OFF** one-time purchase (€19.99 → €5.95), automatically applied, no code | 2026-12-04 |
+| 🪞 | [Musepool](https://musepool.art/en/pricing) | A private library of your taste, shared by you and your AI. Keep images, videos, web pages and 3D models on your own Mac or Windows computer and find them by describing them. The app is free; paid plans add cloud sync and AI image and video generation. | **25% OFF** monthly and **30% OFF** yearly, no code needed: Plus $19.99 → $14.99/month, Pro $49.99 → $37.49/month. The price stays for as long as you stay subscribed | 2027-01-11 |
 
 
 ### Writing & Notes
