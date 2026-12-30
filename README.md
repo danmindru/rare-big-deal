@@ -395,6 +395,7 @@ Free & open-source.
 | 🟠 | [Atris](https://atris.ai/black-friday) | AI team built for human improvement: monthly credits, team members, an agent computer and 60+ studio apps reachable from macOS, web, text, CLI, MCP or ChatGPT. | **25% to 75% OFF** Pro Month 1 ($20 → $5–$15) — Black Friday & Cyber Monday Orb negotiation in 5 turns, at least 25% off guaranteed, no code needed (renews at $20/mo, cancel anytime). | 2026-12-01 |
 
 
+| 🎬 | [Nuance Labs AI](https://nuancelabs.video/) | Create short videos and images from text and photos, with prompt-based iteration, image editing, and animation. | Freemium |  |
 [⬆️ All categories](#table-of-contents)
 
 --------------------------------
