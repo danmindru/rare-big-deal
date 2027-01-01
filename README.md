@@ -293,6 +293,7 @@ Free & open-source.
 | 🔌 | [OpenLLM](https://openllm.sh/pricing) | Connect your AI subscriptions, local models and API keys once and use them in any app on any machine. macOS, Linux and web. | **50% OFF** OpenLLM Pro for the first 2 months ($30 → $15/mo), no code needed. New and free accounts. | 2026-12-04 |
 | 🧊 | [Image3D](https://image3d.io/christmas-deal/) | Single-image and text to watertight 3D mesh (Z-up flat-base STL, 3MF, GLB, OBJ) for 3D printing & game assets. | **60% OFF** — $79 one-time (reg. $199) for 8,000 permanent non-expiring credits + Ultra unlocked | 2026-12-27 |
 | 🪄 | [Apper - AI App & Website Builder](https://apper.io/black-friday) | Build, manage and publish production-ready apps and websites directly from ChatGPT or Claude, with enterprise-level security, database, authentication, permissions, hosting and payments built in. | **50% OFF** all paid plans for one year, no code needed. | 2026-12-31 |
+| 🧩 | [BuildItOmi](https://builditomi.com/sale) | One plan for four AI products: Omi CLI is an AI engineer for the terminal, Omi Work does research, documents and slides, Omi Done is a personal agent, Omi TeamUp gives you AI teammates that ask before anything is sent, paid or published. Free plan without a card. | **90% OFF** a year of any plan, no code needed, paid once, nothing renews: Plus $200 → $20, Pro $600 → $60, Max $2,000 → $200. One month is 75% off. | 2027-01-06 |
 
 
 ### Productivity
